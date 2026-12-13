@@ -1,39 +1,29 @@
-
 # Finance & Quantitative Research
 
-**Aaryan Shah**
+**Aaryan Shah**  
+Business Administration | Computer Science (AI/ML) | Quantitative Finance
 
-Undergraduate student pursuing Business Administration and Computer Science (AI/ML), with a strong interest in quantitative finance, investment research, financial modelling and data-driven decision-making.
+I am an undergraduate student interested in quantitative research, financial markets, investment analysis, and the application of data science to finance.
 
-## Research Interests
-- Quantitative Research
-- Systematic Trading Strategies
-- Investment Banking & M&A
-- Private Equity and LBO Analysis
-- Financial Markets and Risk Management
-- AI/ML Applications in Finance
+## Research interests
+- Quantitative research and systematic strategies
+- Financial markets, portfolio risk and performance measurement
+- Investment banking, M&A and private equity
+- Financial modelling and valuation
+- AI/ML applications in finance
 
-## Projects
+## Portfolio projects
 
 | Project | Focus | Status |
 |---|---|---|
-| Project Atlas | Python-based momentum strategy research and backtesting | In Progress |
-| Project Northstar | AES take-private transaction analysis | Research Portfolio |
-| Project Blackstone | Qualys leveraged buyout analysis | Research Portfolio |
-| Project Phoenix | Wolfspeed restructuring analysis | Research Portfolio |
-| Project Manhattan | Honeywell sum-of-the-parts valuation | Research Portfolio |
+| Project Atlas | Momentum strategy research and backtesting in Python | In progress |
+| Project Northstar | AES take-private transaction analysis | Research portfolio |
+| Project Blackstone | Qualys leveraged buyout analysis | Research portfolio |
+| Project Phoenix | Wolfspeed restructuring analysis | Research portfolio |
+| Project Manhattan | Honeywell sum-of-the-parts valuation | Research portfolio |
 
-## Technical Skills
-- Python — Learning
-- Financial Modelling
-- Excel and PowerPoint
-- Quantitative and Financial Analysis
-- AI-assisted Research
+## Learning and development
+This repository also documents my learning in Python, quantitative methods, research design, and technical interview preparation.
 
-## Objective
-
-To develop rigorous, reproducible research at the intersection of quantitative methods, financial markets and investment analysis.
-
----
-
-*Projects are independent educational research. They are not professional investment advice or representations of actual advisory engagements.*
+## Important note
+Projects are independent educational work. They are not professional investment advice, actual advisory engagements, or a representation of employment by any company. Results and assumptions will be identified and validated before being presented as findings.
